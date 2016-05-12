@@ -7,7 +7,7 @@ Timeline for Project
 - [ ] Potential Website Layouts on Paper/Maybe HTML -- Ariel
 - [ ] Start work on parsing excel I/O with Panda -- Ethan
 
-**May 24**
+**May 17**
 - [ ] Client Meeting #2
 
 **May 20**
