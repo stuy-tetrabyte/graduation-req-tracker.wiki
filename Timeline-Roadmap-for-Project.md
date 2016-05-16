@@ -1,10 +1,10 @@
 Timeline for Project
 ---------------------
 **May 16**
-- [ ] Basic DB Schema -- Ethan
-- [ ] Basic Server Schema -- Yicheng
-- [ ] Basic Graduation Requirements JSON -- Loren
-- [ ] Potential Website Layouts on Paper/Maybe HTML -- Ariel
+- [x] Basic DB Schema -- Ethan
+- [x] Basic Server Schema -- Yicheng
+- [x] Basic Graduation Requirements JSON -- Loren (For requirements, add-on may be added later)
+- [x] Potential Website Layouts on Paper/Maybe HTML -- Ariel
 - [ ] Start work on parsing excel I/O with Panda -- Ethan
 
 **May 17**
