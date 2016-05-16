@@ -24,7 +24,7 @@
 - Present timeline for project
 - What information do they want exported from the site, is it exactly as downloaded, or are extra information required
 - New/Updated course guide is needed for backend to develop
-- Phys Ed Course Codes ? 
+- Database for course codes as well as complete/updated set of courses/course codes?
 
 # Client Meeting #3 Topics/Questions (2016/05/24)
 
