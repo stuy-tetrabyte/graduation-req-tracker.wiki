@@ -1,4 +1,5 @@
 Development Log
+- 5/10 - Client meeting #1 - All
 - 5/10 - Initial commit - Y. Wang
 - 5/11 - Added sample graduation requirements JSON file - L. Maggiore
 - 5/12 - Added development setup tutorial - E. Cheng
@@ -7,6 +8,7 @@ Development Log
 - 5/15 - Finished graduation requirements JSON - L. Maggiore
 - 5/16 - Added SQLConnector class - E. Cheng
 - 5/16 - Wrote database_setup.py, which loads and parses xlsx files into MySQL database - E. Cheng
+- 5/17 - Client meeting #2 - All
 - 5/17 - Added DBManager class - Y. Wang
 - 5/17 - Added course dependency JSON - L. Maggiore
 - 5/19 - Wrote graduation requirement check function - Y. Wang
