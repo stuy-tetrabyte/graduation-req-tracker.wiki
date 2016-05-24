@@ -1,0 +1,20 @@
+Development Log
+- 5/10 - Initial commit - Y. Wang
+- 5/11 - Added sample graduation requirements JSON file - L. Maggiore
+- 5/12 - Added development setup tutorial - E. Cheng
+- 5/13 - Added backend function stubs - E. Cheng
+- 5/13 - Added Flask server stubs - Y. Wang
+- 5/15 - Finished graduation requirements JSON - L. Maggiore
+- 5/16 - Added SQLConnector class - E. Cheng
+- 5/16 - Wrote database_setup.py, which loads and parses xlsx files into MySQL database - E. Cheng
+- 5/17 - Added DBManager class - Y. Wang
+- 5/17 - Added course dependency JSON - L. Maggiore
+- 5/19 - Wrote graduation requirement check function - Y. Wang
+- 5/20 - Initial HTML design - A. Levy
+- 5/20 - Added Flask server information requirements from backend - A. Levy
+- 5/22 - Completed restructuring of backend databases, rewrote database_setup.py and modified DBManager class - Y. Wang
+- 5/22 - Completed design for class page, student page, admin page and login page - A. Levy
+- 5/23 - Added get_student_info and get_grade_info functionality in DBManager - E. Cheng
+- 5/23 - Added get_all_student_info and get_all_students_failed functionality in DBManager - L. Maggiore
+- 5/23 - Added more filter options on class page - A. Levy
+- 5/24 - Added functionality to track if student has not fulfilled a track due to a failed course - Y. Wang
