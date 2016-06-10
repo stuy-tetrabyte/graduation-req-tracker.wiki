@@ -20,3 +20,28 @@ Development Log
 - 5/23 - Added get_all_student_info and get_all_students_failed functionality in DBManager - L. Maggiore
 - 5/23 - Added more filter options on class page - A. Levy
 - 5/24 - Added functionality to track if student has not fulfilled a track due to a failed course - Y. Wang
+- 5/24 - Client Meeting #3 - All
+- 5/25 - Added student search ability - A. Levy
+- 5/25 - Added ability to get student's courses with respect to a specific graduation requirement - Y. Wang
+- 5/26 - Added login check function decorators - E. Cheng
+- 5/26 - Added ability to get course track suggestions - Y. Wang
+- 5/26 - Student view integrated with backend - E. Cheng
+- 5/27 - Finished course suggestion feature in backend - Y. Wang
+- 5/28 - Finished student filter - Y. Wang
+- 5/31 - Client Meeting #4 - All
+- 6/02 - AND/OR switch for filter in backend - L. Maggiore
+- 6/02 - Began setup.sh script - E. Cheng
+- 6/03 - Considering if adding current schedule is feasible - L. Maggiore
+    - Decided not feasible
+- 6/06 - Added exporting to xls in filtered class view - E. Cheng
+- 6/07 - Finished filter AND/OR switch - A. Levy and L. Maggiore
+- 6/07 - Finished uploading graduation requirements JSON and JSON format checks - Y. Wang
+- 6/07 - Added @stuy.edu OAuth login - E. Cheng
+- 6/08 - Added track names to student view - Y. Wang
+- 6/08 - Added uploads for login information (admins and student/OSIS) as well as format guards - Y. Wang
+- 6/08 - Fixed setup.sh and updated README.md - E. Cheng
+- 6/08 - Fixed bug with logging out token-revoke - E. Cheng
+- 6/08 - Added student view redirection - E. Cheng
+- 6/09 - Added number of terms left to student view - Y. Wang
+- 6/09 - Fixed setup.sh with pip dependencies - Y. Wang
+- 6/09 - Merged everything into master - Y. Wang
